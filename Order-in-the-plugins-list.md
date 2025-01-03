@@ -1,1 +1,0 @@
-First plugin written out in the plugins list will be the gamemode that's going to happen by default when no other gamemodes occured.
