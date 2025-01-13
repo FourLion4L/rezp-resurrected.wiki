@@ -1,3 +1,4 @@
+## **Configuration**
 [Gamemodes][gamemodes]
 [Classes][classes]
 [Test3][test]
