@@ -1,7 +1,7 @@
 ## **Configuration**
-[Gamemodes][gamemodes]
-[Classes][classes]
-[Test3][test]
+### [Gamemodes][gamemodes]
+### [Classes][classes]
+### [Test3][test]
 
 [gamemodes]: https://github.com/FourLion4L/rezp-resurrected/wiki/Gamemodes
 [classes]: https://github.com/FourLion4L/rezp-resurrected/wiki/Classes
